@@ -24,6 +24,8 @@ Consistency is part of how we scale. Before creating a new repository, please re
 
 ☁️ **[Azure Resource Naming Convention](azure-resource-naming.md)** — the segment-based pattern for naming Azure resources consistently across projects and environments.
 
+🟦 **[GCP Project Naming Convention](gcp-project-naming.md)** — how we name Google Cloud projects, folders and labels, including the org token that keeps project IDs globally unique.
+
 ## Get in touch
 
 Find us at [cloud-tek.io](https://cloud-tek.io).
