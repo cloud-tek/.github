@@ -58,6 +58,11 @@ on:
         type: boolean
         default: false
         required: false
+      native-aot:
+        description: "Install the native toolchain (clang, zlib) for Native AOT publishing"
+        type: boolean
+        default: false
+        required: false
 
 jobs:
   dagger:
@@ -119,6 +124,7 @@ jobs:
             --buildNumber ${{ github.run_number }}
             --collectCoverage
             ${{ inputs.docker-socket && '--with-docker' || '' }}
+            ${{ inputs.native-aot && '--with-native-aot' || '' }}
             export --path ${{ github.workspace }}/${{ inputs.directory }}
           cloud-token: ${{ secrets.DAGGER_CLOUD_TOKEN }}
 
