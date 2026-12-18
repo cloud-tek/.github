@@ -48,6 +48,8 @@ jobs:
 | `cloudtek-build-version` | string | no | `10.0.0` | CloudTek.Build.Tool version |
 | `target` | string | no | `All` | NUKE build target |
 | `skip` | string | no | `""` | NUKE targets to skip (comma-separated) |
+| `docker-socket` | boolean | no | `false` | Run a Docker-in-Docker service for the build (e.g. for Testcontainers) |
+| `native-aot` | boolean | no | `false` | Install the native toolchain (clang, zlib) for Native AOT publishing; needs a dagger-module that supports `withNativeAot` |
 
 **Secrets:**
 
