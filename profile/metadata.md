@@ -33,5 +33,6 @@ Using a standardized, short identifier ensures a consistent developer experience
 |Operations                 |ops             |N/A   |
 |AI                         |ai              |N/A   |
 |Villy                      |villy           |N/A   |
+|Agentic delivery (ADLC)    |adlc            |PoC of the agentic delivery process; docs in cloud-tek-poc/poc-adlc-doc |
 
 
