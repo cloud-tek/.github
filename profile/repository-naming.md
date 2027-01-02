@@ -10,7 +10,7 @@ The following repositories can be created per-project, without having to follow 
 
 ### Component Breakdown
 
-1. **`{project-slug}`** (Required): The project/system identifier (`idp`, `abc`, `poc`, etc.).
+1. **`{project-slug}`** (Required): The project/system identifier (`idp`, `abc`, etc.), from [Metadata Management](metadata.md). Proof-of-concept repositories use the reserved prefix `poc` here instead. It is not a project slug, and these repositories live in the [cloud-tek-poc](https://github.com/cloud-tek-poc) organization.
 2. **`[-layer]`** (Optional): The architectural tier. **Strictly limited to:** `be` | `fe`.
 3. **`[-domain]`** (Optional/Highly Recommended): The technical, language, or business domain (`azure`, `k8s`, `npm`, `cfworkers`, `cfpages`, `payments`).
 4. **`[-desc]`** (Optional): Contextual modifier or sub-domain to prevent naming collisions (e.g., `pipeline`, `sync`, `chat`).
