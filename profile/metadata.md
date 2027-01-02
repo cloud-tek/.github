@@ -26,13 +26,16 @@ Using a standardized, short identifier ensures a consistent developer experience
 
 ## Projects
 
+> **Note**
+> `poc` is not a project slug. Proof-of-concept repositories live in the [cloud-tek-poc](https://github.com/cloud-tek-poc) organization and use the reserved `poc-` prefix. In cloud resource names, `poc` is an [environment code](environments.md#environment-codes), used together with the slug of the project the work belongs to.
+
 |Project Name               |Project Slug    |Notes |
 |---------------------------|----------------|------|
 |Internal Developer Platform|idp             |N/A   |
-|Proof of concept           |poc             |N/A   |
 |Operations                 |ops             |N/A   |
 |AI                         |ai              |N/A   |
 |Villy                      |villy           |N/A   |
+|Hive                       |hive            |.NET microservices framework (public OSS): [cloud-tek/hive](https://github.com/cloud-tek/hive) |
 |Agentic delivery (ADLC)    |adlc            |PoC of the agentic delivery process; docs in cloud-tek-poc/poc-adlc-doc |
 
 
