@@ -54,7 +54,7 @@ name = {slug}-{env}-{module}[-qualifier]
 | Segment     | Required | Length | Charset    | Rules |
 |-------------|----------|--------|------------|-------|
 | `slug`      | yes      | 2–5    | `[a-z0-9]` | Project slug from [metadata.md](metadata.md). Must start with a letter. |
-| `env`       | yes      | 3      | enum       | Environment code from the [Azure convention](azure-resource-naming.md#environment-codes): `poc ops dev tst prf stg prd`. |
+| `env`       | yes      | 3      | enum       | [Environment code](environments.md#environment-codes): `poc ops dev tst prf stg prd`. |
 | `module`    | yes      | 3–5    | `[a-z0-9]` | Business module / workload, same code as in Azure. `core` when a project has only one module. Reserved platform codes below. |
 | `qualifier` | no       | 1–4    | `[a-z0-9]` | Disambiguator (`02`, `blue`, `data`). Also used to recreate a deleted project. |
 | `token`     | yes      | 4      | `[0-9a-f]` | The org token. Constant: **`0213`**. |
@@ -123,7 +123,7 @@ cloud-tek.io            organization
    └─ poc-ai
 ```
 
-- **Level 1**: environment code, exactly as in the environment table. Created on first use.
+- **Level 1**: environment code, exactly as in the [environment table](environments.md#environment-codes). Created on first use.
 - **Level 2**: `{env}-{slug}`. Projects live here.
 - No deeper levels until a project needs different IAM per module.
 
